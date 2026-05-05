@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choclate WebPage</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="choclate.css">
+    <style>
+body {
+  margin: 0;
+}
+#hero {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#hero h1 {
+  color: white;
+  font-size: 60px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  position: relative;
+  z-index: 2;
+}
+.hero-bg,
+.hero-deco {
+  position: absolute;
+  z-index: 1;
+}
+.about-img {display: flex;align-items: center;
+justify-content: center;
+padding: 80px 10%;
+gap: 60px;
+}
+.reverse {flex-direction: row-reverse;
+}
+.image {flex: 1;
+}
+.about-text {flex: 1;
+max-width: 500px;
+}
+.btn-read-all {
+display: inline-block;
+padding: 14px 45px;
+border: 2px solid #1a1a1a;
+color: #1a1a1a;
+text-decoration: none;
+font-size: 12px;
+font-weight: 700;
+letter-spacing: 3px;
+text-transform: uppercase;
+transition: 0.3s;
+}
+.btn-read-all:hover { background: #1a1a1a;
+color: #fff;
+ }
+</style>
+   
+</head>
+<body>
+    <header>
+        <div class="heading"><a href="#" class="logo">
+            <img src="https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/lmobile-ogo.png" alt="logo"></a>
+        <nav class="main-nav">
+            <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#about">Team</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+       <div class="accounts">
+            <a href="#" class="accounts-icon"><i class="fab fa-facebook-f"></i> </a>
+            <a href="#" class="accounts-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="accounts-icon">
+            <i class="fab fa-instagram"></i></a>
+         </div>
+        </div>
+    </header>
+
+    <section id="hero">
+      <h1>Our Team</h1>
+    <div class="hero-bg"></div>
+    <div class="hero-deco deco-1"></div>
+    <a href="#about" class="hero-scroll-arrow"></a>
+  </section>
+
+<section class="about-img reverse">
+  <div class="image">
+    <img src="https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/team-1.png">
+  </div>
+  <div class="about-text">
+    <h1><em>History</em><br>of manufacturer</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.Lorem ipsum dolor sit amet, consectetur adipisicing elit</p>
+    <a href="#" class="btn-read-all">READ ALL</a>
+  </div>
+</section>
+<section class="about-img">
+  <div class="image">
+    <img src="https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/team-2.png">
+  </div>
+  <div class="about-text">
+    <h1><em>History</em><br>of manufacturer</h1>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.Lorem ipsum dolor sit amet, consectetur adipisicing elit</p>
+    <a href="#" class="btn-read-all">READ ALL</a>
+  </div>
+</section>
+
+ <footer>
+  <div class="footer-logo">
+    <a href="#"><img src="https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/logo.png"></a>
+  </div>
+  <div class="footer-copy">
+    <p>© Copyright Qode Interactive — All Rights Reserved</p>
+    <p>Proudly Made For You.</p>
+  </div>
+ <div class="footer-social">
+  <a href="#"><i class="fab fa-facebook-f"></i></a>
+  <a href="#"><i class="fab fa-twitter"></i></a>
+  <a href="#"><i class="fab fa-instagram"></i></a>
+</div>
+</footer>

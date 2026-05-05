@@ -1,0 +1,455 @@
+*, *::before, *::after{
+    margin: 0; padding: 0;box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color:#1a1a1a;
+    background: #ffffff;
+    overflow-x: hidden;
+}
+img{ max-width:100%;display: block;}
+a{text-decoration: none;color:initial;}
+header{
+    position:fixed;
+    top:0;left:0;right:0;z-index: 999;
+    background: rgba(255,255,255,0.0);
+    transition: background 0.35s;
+} .heading{
+    display:flex;
+    align-items:center;justify-content: space-between;
+    padding:22px 60px;
+
+}
+.logo img{ height:32px;}
+nav.nav-main{ display: flex;align-items: center;}
+nav-main-nav ul{
+    display:flex;
+    list-style:none;
+    align-items: center;
+    flex-direction: row;
+    margin:0;padding:0;
+gap:0;}
+nav.main-nav ul li{ display: inline-block;}
+nav.main-nav ul li a {
+      font-family: Verdana, Geneva, Tahoma, sans-serif;font-size: 13px;
+      font-weight: 600;
+      color: #110e0e;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 8px 22px;
+      position: relative;
+      transition: color 0.2s;
+      display: inline-block;
+      white-space: nowrap();
+    }
+    nav.main-nav ul li a::after {content: '';
+      position: absolute;
+      height: 1px;
+      background: #ffffff;
+      bottom: 0; left: 22px; right: 22px;
+      transform: scaleX(0);
+      transition: transform 0.25s;
+    }
+ 
+    nav.main-nav ul li a:hover::after,
+    nav.main-nav ul li a.active::after { transform: scaleX(1); }
+  
+.accounts {
+  display: flex;
+  gap: 12px;
+}
+.accounts-icon { width: 40px;
+ height: 40px;
+background: #f6c6d3;   
+color: black;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+text-decoration: none;
+font-size: 16px;
+transition: 0.3s;
+}
+.accounts-icon:hover {
+  background: black;
+  color: white;
+}
+
+
+
+#hero {position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    overflow: hidden;
+    background: #372418;
+    } .hero-bg {
+    position: absolute;
+    inset: 0;background-image: url('https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/slider-background.jpg');
+    background-size: cover;
+    background-position: center;
+    animation: zoomIn 10s ease-out forwards;
+    }
+@keyframes zoomIn {from { transform: scale(1.08); }
+      to   { transform: scale(1); }
+    }
+.hero-graphic {position: absolute;
+      inset: 0;background-image: url('https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/slider-graphic-3.png');
+    background-size: 75% auto;
+    background-position: center;
+    background-repeat: no-repeat;
+      animation: fadeIn 1.2s 0.3s ease both;
+    }
+@keyframes fadeIn {from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+.hero-deco {
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: contain;
+    }
+ .deco-1 {width: 147px; height: 164px;
+      left: 0; bottom: 20%;background-image: url('https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/graphic-1.png');
+    animation: floatUp 1.5s 0.2s ease both;
+    }
+ 
+.deco-2 {width: 100px; height: 54px;
+      right: 10%; top: 30%;background-image: url('https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/slider-graphic-2.png');
+      animation: floatUp 2s 0.15s ease both;
+    }
+ .deco-3 { width: 90px; height: 90px;right: 30%; top: 20%;
+    background-image: url('https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/graphic-3.png');
+    animation: floatUp 1.2s 0.5s ease both;
+    }
+.deco-4 {width: 80px; height: 97px;
+right: 40%; top: 10%;background-image: url('https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/graphic-4.png');
+animation: floatUp 1s 0.4s ease both;
+}.deco-5 {
+ width: 129px; height: 140px;
+left: 11%; top: 45%;background-image: url('https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/graphic-5.png');
+animation: floatUp 1.8s 0.7s ease both;
+    }
+ @keyframes floatUp {from { opacity: 0; transform: translateY(40px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+ .hero-scroll-arrow {position: absolute;
+    bottom: 40px;
+    left: 50%;
+    width: 50px; height: 50px;
+    transform: translateX(-50%);
+background-image: url('https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/slider-graphic-4.png');background-size: contain;
+    background-repeat: no-repeat;
+    animation: bounce 1.8s infinite;
+    }
+ @keyframes bounce { 0%, 100% { transform: translateX(-50%) translateY(0); }
+      50%  { transform: translateX(-50%) translateY(10px); }
+    }
+ 
+    
+#about{
+padding:88px 0 150px;}
+.about-inner{
+    max-width:1200px;
+    margin:0 auto; padding:0 40px;
+    display:grid;grid-template-columns: 1fr 1fr;gap:6opx;
+    align-items: center;
+}.about-image img {
+ width: 100%;
+box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+.about-text {
+    text-align: center;
+    padding-top: 67px;
+} .about-text h1 {font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 54px;
+    line-height: 1.1;margin-bottom: 40px;
+ }.about-text h1 strong em {
+      font-style: italic;
+      font-weight: 700;
+    }.about-text p {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #555;
+      margin-bottom: 40px;  } 
+.btn-readall {
+display: inline-block;
+border: 2px solid #1a1a1a;
+padding: 14px 40px;
+font-size: 12px;
+font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #3b3838;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.btn-readall:hover {
+background: #1a1a1a;
+color: #ffffff;
+}
+
+
+#sections {display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    }
+ 
+.section-item {position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    }
+ .section-item img {width: 100%;height: 420px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+    }
+.section-item:hover img { transform: scale(1.07); }
+ .section-overlay {position: absolute;inset: 0;
+    background: rgba(0,0,0,0.52);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.35s;
+    }
+.section-item:hover .section-overlay { opacity: 1; }
+.section-overlay h1 {font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 36px;
+    font-weight: 400;color: #ffffff;
+     text-align: center;
+    line-height: 1.2;
+    }
+.section-overlay h1 strong em {
+    font-style: italic;font-weight: 700;
+    }    
+
+
+#choclates {
+      padding: 188px 40px 133px;
+      text-align: center;
+    }  
+.choclates-row {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    gap: 20px;
+    }
+.choclates-card { padding: 0 20px; }
+ .choclates-card img {width: 100%;
+    margin: 0 auto 19px;
+}.choclates-card h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    font-weight: 400;margin-bottom: 22px;
+    line-height: 1.2;
+ }
+ .choclates-card h3 strong em {
+    font-style: italic;
+    font-weight: 700;
+ }
+ .choaclates-card p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #555;
+    }    
+.video-section {
+    background-image: url("https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/video-background.jpg");
+    background-size: cover;
+    height: 80vh;
+    transition: 1s;
+    margin-top: 120px;
+    opacity: 1;
+}
+.video-section:hover {
+    transform: scale(1.04);
+    opacity: 0.9;
+}
+.card {
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+}
+video {
+  width: 80%;
+}
+ 
+
+#Reviews { background-image: url('https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/testimonials-background.png');
+    background-size: contain;
+      padding: 180px 40px 200px;
+      text-align: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    }
+ #Reviews h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 54px;
+    margin-bottom: 50px;
+    }
+#Reviews h1 strong em {
+      font-style: italic;
+      font-weight: 700;
+    }
+.Review-box { max-width: 760px;
+    margin: 0 auto;
+    position: relative;
+    }
+.Rev-radio { display: none; }
+    .Rev-content {
+      display: none;
+    }
+ 
+#r1:checked ~ .Rev-items #tc1,#r2:checked ~ .Rev-items #tc2 { display: block; }
+ #r1:checked ~ .Rev-dots label[for="r1"],#r2:checked ~ .Rev-dots label[for="r2"] {
+    background: #1a1a1a;
+    }
+ .Rev-items p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #555;font-style: italic;
+    margin-bottom: 24px;
+    }
+.Rev-author {
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #1a1a1a;
+    }
+.Rev-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 36px;
+    } 
+.Rev-dots label {width: 10px; height: 10px;
+   border-radius: 50%;
+    display: block;
+    background: #ccc;
+    cursor: pointer;
+    transition: background 0.2s;
+}.Rev-dots label:hover { background: #1a1a1a; }
+
+.map-wrapper{
+  position: relative;
+}
+.map-section iframe {
+  width: 100%;
+  height: 350px;
+  border: none;
+}
+.contact-section { position: absolute;
+top: 120px;left: 50%;
+transform: translateX(-50%);
+width: 80%;
+display: flex;
+justify-content: space-between;
+padding: 60px 100px;
+gap: 50px;background: #f9f6f2;
+z-index: 5;            
+ box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.form-left {
+  flex: 1;
+}
+.form-left form {
+  display: flex;
+  flex-direction: column;
+}
+.form-left input,
+.form-left textarea {
+  border: none;
+  border-bottom: 1px solid #000;
+  margin-bottom: 25px;
+  padding: 10px;
+  width: 100%;
+}
+.info-right {flex: 1;
+}
+.info-right h2 {font-size: 28px;
+}
+.info-right p { margin-bottom: 10px;
+ color: #555;
+} 
+#galimg {position: relative;
+margin-top: -100px;  
+z-index: 1;          
+}
+#galimg img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+#gallery {
+  padding: 60px 100px;
+  max-width: 1200px;
+  margin: auto;
+}
+.gallery-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+.gallery-img {
+  overflow: hidden;
+  cursor: pointer;
+}
+.gallery-img img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.gallery-img:hover img {
+  transform: scale(1.08);
+}
+
+footer {
+  background: url('https://bridge248.qodeinteractive.com/wp-content/uploads/2018/06/footer-img.jpg') no-repeat center/cover;
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+.footer-logo{
+    text-align: center;
+}
+.footer-logo a{
+    display: inline-block;
+}
+.footer-logo img {
+    display: block;
+  margin: 0 auto 20px;
+}
+.footer-copy {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+.footer-social {
+  display: inline-flex;
+  justify-content: center;
+  gap: 15px;
+}
+.footer-social a {
+  width: 45px;
+  height: 45px;
+  background: white;
+  color: black;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+.footer-social a:hover {
+  background: black;
+  color: white;
+}
